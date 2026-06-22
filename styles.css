@@ -109,3 +109,36 @@ footer {
     justify-content: space-between;
     padding: 20px 40px;
 }
+
+/* Keyframes */
+@keyframes fadeSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply to hero text */
+.hero h1,
+.hero p,
+.hero .cta-btn {
+    animation: fadeSlideUp 1s ease forwards;
+    opacity: 0;
+}
+
+/* Stagger the elements */
+.hero h1 {
+    animation-delay: 0.2s;
+}
+
+.hero p {
+    animation-delay: 0.4s;
+}
+
+.hero .cta-btn {
+    animation-delay: 0.6s;
+}
